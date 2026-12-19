@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { Outlet } from "react-router-dom";
 import Loading from "../components/Loading";
-import Sidebar from "../components/SideBar";
+import Sidebar from "../components/Sidebar";
 import { useSelector} from "react-redux";
 
 
